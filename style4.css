@@ -1,0 +1,130 @@
+/* Style the body */
+body {
+  font-family: Arial;
+  margin: 0;
+}
+/* Header/Logo Title */
+.header {
+  padding: 60px;
+  text-align: center;
+  background: #labc9c;
+  color: white;
+  font-size: 30px;
+}
+/* Page Content */
+.content{
+  padding:20px;
+  width:50%;
+}
+background-image: url (pemandangan.jpg);
+background-position: center;
+.header {
+  padding: 200px;
+  text-align: center;
+  background-image: url (pemandangan.jpg);
+  background-position: center;
+  font-size: 30px;
+}
+.header hi {
+  border: 5px solid #ffff;
+}
+.header h1 { 
+  border: 5px solid #ffff;
+  padding: 5px;
+  widht: 40%;
+}
+<div clas="header">
+ <center><h1>Bagian header</h1></center>
+ <p>Belajar Membuat Header Sederhana</p>
+</div>
+<link rel="stylesheet" href="header.css">
+<link rel="stylesheet" href="NavbarHorz.css"
+h1 {
+  color: blue;
+}
+h1 {
+  color: #ff5733; /* Warna oranye */
+}
+h2 {
+  color: #f00; /* Warna merah (3 digit) */
+}
+p {
+  color: rgb(255, 87, 51); /* Warna oranye */
+}
+p {
+color: rgb(255, 87, 51 0.5); /* Warna oranye dengan 50% transparansi */
+}
+p {
+  color: hsl(300,76%, 72%); /* Warnamagenta */
+}
+p {
+color: hsl(300, 76%, 72%, 0.5); /* Warna magenta dengan transparasi 50% */
+}
+.tombolsaya {
+    background-color: lightblue;
+}
+body {
+  background-image: url(background.jpg);
+}
+body {
+  background-image: url(logo.png);
+  background-repeat: repeat;
+}
+body {
+  background-image: url(logo.png);
+  background-repeat: repeat;
+}
+body {
+  background-image: url(logo.png);
+  background-repeat: repeat-x;
+}
+body {
+  background-image: url(logo.png);
+  background-repeat: repeat-y;
+}
+body {
+  background-image: url(https://emir.co.id/wp-content/uploads/2016/11/RevisiOpsiLogo_10feb22-fix.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: top;
+  background-size: 50%:
+  }
+}
+body {
+  background-image: url(https://emir.co.id/wp-content/uploads/2016/11/RevisiOpsiLogo_10feb22-fix.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: bottom;
+  background-size: 50%;
+  }
+}
+body {
+  background-image: url(https://emir.co.id/wp-content/uploads/2016/11/RevisiOpsiLogo_10feb22-fix.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: left;
+  background-size: 50%;
+  }
+}
+body {
+  background-image: url(https://emir.co.id/wp-content/uploads/2016/11/RevisiOpsiLogo_10feb22-fix.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: right;
+  background-size: 50%;
+  }
+}
+body {
+  background-image: url(https://emir.co.id/wp-content/uploads/2016/11/RevisiOpsiLogo_10feb22-fix.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: 50% 50%;
+  background-size: 50%;
+  }
+}
+body {
+  background-color: #ffffff;
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+}
